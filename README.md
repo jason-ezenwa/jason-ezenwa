@@ -10,7 +10,7 @@ I am adept at crafting clean and testable code, to develop and seamlessly integr
 
 I have a track record of architecting, developing and deploying highly efficient software, enhancing data visualization, and elevating online visibility through effective SEO. I have successfully delivered high-quality software solutions utilized by thousands of individuals across the blue collar, fintech, data, and lifestyle industries while working at LaborHack, Peppermint and Wynk Limited.
 
-FYI, I am currently working on [Quarry](https://github.com/jason-ezenwa/quarry), [Gist](https://github.com/jason-ezenwa/gist), [Zen](https://github.com/jason-ezenwa/zen-finance) and [slack-hop](https://github.com/jason-ezenwa/slack-hop), you can have a look ;)
+FYI, I am currently working on [Quarry](https://github.com/jason-ezenwa/quarry), [Chowder](https://github.com/jason-ezenwa/chowder), [Gist](https://github.com/jason-ezenwa/gist), [Zen](https://github.com/jason-ezenwa/zen-finance) and [slack-hop](https://github.com/jason-ezenwa/slack-hop), you can have a look ;)
 
 When I'm not coding, you can find me watching football matches, playing video games, watching anime & TV shows, or reading comic books. I love exploring new things and learning new skills.
 
@@ -19,6 +19,8 @@ When I'm not coding, you can find me watching football matches, playing video ga
 
 👨🏾‍💻 I have practical experience in building responsive and accessible web applications. Some notable projects include:
 - Quarry: An AI agent for job applications. You chat with it about a role and it gives you a fit report, tailors your resume and writes a cover letter you can download, with mock interviews coming next. It is built with TypeScript, React, NestJS and MongoDB. You can find it here: https://github.com/jason-ezenwa/quarry
+
+- Chowder: Stop thinking about what to eat. Chowder plans your meals around your tastes and places the orders for you on your Chowdeck account: ask for a week of lunches under a budget and it puts the plan together, then orders each one when you confirm. It is built with TypeScript, React, NestJS and MongoDB. You can try it here: https://chowder.chukwuemelie.com, and find the code here: https://github.com/jason-ezenwa/chowder
 
 - Gist: Read along, get recaps from the cast, then talk it through. A reading companion for the books you own: upload an EPUB or PDF, and after each chapter you get a recap and a chat that only knows what you have read so far. It is built with TypeScript, React, NestJS and MongoDB. You can try it here: https://gist.chukwuemelie.com, and find the code here: https://github.com/jason-ezenwa/gist
 
